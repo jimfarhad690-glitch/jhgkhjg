@@ -1,0 +1,1 @@
+var e=`/static/threats/warning.png`;export{e as t};

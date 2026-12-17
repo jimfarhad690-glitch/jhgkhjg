@@ -1,0 +1,1 @@
+var e=`/static/chrome/chrome-logo.png`;export{e as t};
